@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin\\Release\\net6.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/2eebde36-f6d7-49d7-a4fc-49f65878f2b3/resourceGroups/rg-weatherAPI/providers/Microsoft.Web/sites/protectedweatherapi"
+}
